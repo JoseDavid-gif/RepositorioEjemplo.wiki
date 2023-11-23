@@ -50,31 +50,31 @@ integracion creada en el paso 1.
 
 ![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/c6ec2dd6-1ec3-4e06-86f7-b8d579daa694)
 
-![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/25f5d372-9648-4dc9-b268-9bdcafc179b8)
+![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/e53e81be-4a5a-408a-a3ba-ea3eb603a092)
 
 ![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/53a9d799-6ef3-4fac-9216-9d1a41fa81f9)
 
-![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/9e2c2e72-67a2-4bc0-9b3a-5f550a2369a3)
+![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/15a5ce55-3cb5-4dc6-9112-4ad081855553)
 
 ![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/9ba7d96b-fe7f-4fea-adac-4e6fe280741e)
 
-![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/f5c7dfc5-f359-45e7-8e4f-6b810944b8a8)
+![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/90f78796-4d0e-41ed-acb0-96a2789a5c04)
 
 ![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/63f413c4-5a2f-44ab-9e21-3a7e19d6f8e7)
 
-![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/bb4372c7-abac-40b9-b1ac-fb2b96f8398a)
+![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/8d4cb615-7c4f-4b9f-a0d8-590c49421e8f)
 
 ![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/0394c6a0-ac13-475c-bc24-26007072b645)
 
-![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/8638fc2a-bc14-44b0-b85c-9c4c89ce1c30)
+![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/f02f36a8-390b-4a0e-9e53-31c8b08e7527)
 
 ![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/53ff1a0d-bc4c-48e8-bca6-0b8b733ace4d)
 
-![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/50ea64b4-0626-41d9-b3fe-f6efcd5c40d8)
+![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/dbff2408-be02-47bf-802b-c58aabf4ef6b)
 
 ![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/24aaaf85-9555-4a92-ac6f-b172215fe3f4)
 
-![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/ffd2d74b-7086-40c5-9537-9770fc69f709)
+![image](https://github.com/JoseDavid-gif/RepositorioEjemplo/assets/116086797/da4b569f-100b-4c20-981b-f122da5e27ea)
 
 
 3. Calcula el error que se presenta en cada aproximación. 
