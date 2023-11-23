@@ -38,7 +38,13 @@ Utilizando los conceptos expuestos anteriormente debe:
 calcular el valor aproximado de cualquier función . Se recomienda analizar lo 
 siguiente:
 1. El tipo de dato que devolverá la función integración 
-2. ¿Cuáles son los parámetros que recibe la función? 
+
+
+La función integración devolvera un tipo de dato double 
+
+3. ¿Cuáles son los parámetros que recibe la función? 
+
+los parámetros que recibe la función son f, a y b. F se refiere a la función, a se refiere al limite inferior y b se refiere al limite superior  
 
 **FUNCION INTEGRACIÓN**
 
