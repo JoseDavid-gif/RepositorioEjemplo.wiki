@@ -1,7 +1,6 @@
 Programación Funcional y Reactiva 
 Trabajo de consulta
 
-NOMBRE: JOSE DAVID CARAGUAY ARMIJOS
 
 Higher Order Functions 
 
